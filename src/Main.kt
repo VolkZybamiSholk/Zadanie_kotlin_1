@@ -1,5 +1,5 @@
 fun main(){
-    println("Задание какое запустить? ")
+    println("Задание какое запустить? \n 1 перевод, 2 лайки, 3 сервис музыки?")
     val a = readln()
     if(a == "1") zad1()
     else if(a == "2") zad2()
@@ -25,9 +25,9 @@ fun zad2() {
     val Likes : Int = readln().toInt()
     //конец строки вывода какое слово будет
     var Stroka2:String = ""
-    if(Likes% 10 == 1) Stroka2 = "человеку"
-    else if(Likes % 10 == 2 || Likes % 10 == 3 || Likes % 10 == 4) Stroka2="людям"
-    else Stroka2= "человекам"
+    if(Likes == 1 || Likes% 10 == 1 && Likes != 11) Stroka2 = "человеку"
+    else if(Likes == 11 || Likes % 10 == 2 || Likes % 10 == 3 || Likes % 10 == 4) Stroka2="людям"
+    else Stroka2="людям"
     //дополняем конец словом
     val Stroka = "Понравилось $Likes $Stroka2"
     println(Stroka)
